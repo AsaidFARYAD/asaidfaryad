@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230">
+<defs><linearGradient id="ul"><stop offset="0" stop-color="#8fbf6a"/><stop offset="1" stop-color="#e6edf3"/></linearGradient><linearGradient id="rn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fbf6a"/><stop offset="1" stop-color="#e6edf3"/></linearGradient></defs>
+<rect x="1" y="1" width="438" height="228" rx="20" fill="#070b18"/><rect x="1" y="1" width="438" height="228" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/>
+<clipPath id="sh"><rect x="1" y="1" width="438" height="228" rx="20"/></clipPath><g clip-path="url(#sh)"><rect x="-160" y="0" width="90" height="230" fill="#ffffff" opacity=".05" transform="skewX(-20)"><animate attributeName="x" values="-160;600" dur="6s" begin="1.2s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="438" height="228" rx="20" fill="none" stroke="url(#rn)" stroke-width="2" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86"><animate attributeName="stroke-dashoffset" values="0;-100" dur="7s" begin="0.2s" repeatCount="indefinite"/></rect>
+<g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="416" y="58" fill="none" stroke="#ffffff" stroke-opacity=".22" font-size="46" font-weight="800" text-anchor="end">02</text>
+<circle cx="28" cy="34" r="4" fill="#F0A04B"/>
+<text x="40" y="38.5" fill="#8b949e" font-size="11.5" font-weight="700" letter-spacing="3">E-COMMERCE</text>
+<text x="24" y="70" fill="#ffffff" font-size="22" font-weight="800">CUP2EAT</text>
+<rect x="24" y="80" width="0" height="3" rx="1.5" fill="url(#ul)"><animate attributeName="width" values="0;56" dur="1s" begin="0.2s" fill="freeze"/></rect>
+<text x="24" y="110" fill="#aab3bc" font-size="13.5">E-commerce store: catalogue, cart, checkout, order</text><text x="24" y="130" fill="#aab3bc" font-size="13.5">tracking, GST invoices, admin</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="0.70s" fill="freeze"/><rect x="24" y="146" width="51" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/><text x="49.5" y="163.5" fill="#e8ebe6" font-size="12" text-anchor="middle">HTML</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="0.82s" fill="freeze"/><rect x="83" y="146" width="44" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/><text x="105" y="163.5" fill="#e8ebe6" font-size="12" text-anchor="middle">CSS</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="0.94s" fill="freeze"/><rect x="135" y="146" width="94" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/><text x="182" y="163.5" fill="#e8ebe6" font-size="12" text-anchor="middle">JavaScript</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="1.06s" fill="freeze"/><rect x="237" y="146" width="101" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/><text x="287.5" y="163.5" fill="#e8ebe6" font-size="12" text-anchor="middle">Admin panel</text></g>
+<line x1="24" y1="188" x2="416" y2="188" stroke="#ffffff" stroke-opacity=".10"/>
+<text x="24" y="213" fill="#e6edf3" font-size="13.5" font-weight="700">Live demo  →<animate attributeName="opacity" values="1;.6;1" dur="2.4s" repeatCount="indefinite"/></text>
+<text x="416" y="213" fill="#8b949e" font-size="11" letter-spacing="2" text-anchor="end">TAF DEMO</text>
+</g>
+</svg>

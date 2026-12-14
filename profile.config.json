@@ -1,0 +1,77 @@
+{
+  "_help": "Edit this file to change what the profile shows. TAF demos come automatically from TAF-demos/projects.json (entries with showOnProfile: true). Add your own non-TAF projects under extraProjects.",
+  "user": "AsaidFARYAD",
+  "demos": {
+    "repo": "AsaidFARYAD/TAF-demos",
+    "branch": "main",
+    "file": "projects.json",
+    "liveBase": "https://asaidfaryad.github.io/TAF-demos/"
+  },
+  "extraProjects": [
+    {
+      "id": "fyp",
+      "title": "AI-Based Community Hub",
+      "tagline": "Final Year Project: React + Express API + Python AI service with MongoDB",
+      "type": "Final Year Project",
+      "tech": [
+        "React",
+        "Express",
+        "MongoDB",
+        "FastAPI"
+      ],
+      "url": "https://github.com/AsaidFARYAD/FYP",
+      "button": "View code",
+      "color": "#e9dcb5",
+      "emoji": "🤖"
+    }
+  ],
+  "statsExcludeRepos": [
+    "asaidfaryad"
+  ],
+  "skills": [
+    [
+      "Languages",
+      [
+        "js",
+        "ts",
+        "python",
+        "php",
+        "java",
+        "cpp",
+        "dart"
+      ]
+    ],
+    [
+      "Frontend",
+      [
+        "html",
+        "css",
+        "react",
+        "tailwind",
+        "vite",
+        "flutter"
+      ]
+    ],
+    [
+      "Backend & AI",
+      [
+        "nodejs",
+        "express",
+        "fastapi",
+        "sklearn",
+        "mongodb",
+        "mysql"
+      ]
+    ],
+    [
+      "Tools",
+      [
+        "git",
+        "github",
+        "vscode",
+        "postman"
+      ]
+    ]
+  ],
+  "iconStyle": "color"
+}
